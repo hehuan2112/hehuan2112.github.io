@@ -1,5 +1,222 @@
 [
 {
+    "thumb": "amia26/cdeatlas-thumb.jpg",
+    "title": "CDEAtlas: Interactive Visualization and Exploration of Common Data Elements at Scale",
+    "authors": "Vincent Zhang, Ruey-Ling Weng, Yujia Zhou, Lingfei Qian, Hua Xu, Huan He, Na Hong",
+    "date": "Nov 11, 2026",
+    "source": "AMIA 2026 Annual Symposium (Paper - Regular)",
+    "type": "conference",
+    "place": "Dallas, TX",
+    "links": [
+        [
+            "AMIA program",
+            "https://amia.secure-platform.com/symposium/gallery/rounds/82037/details/31961",
+            "program"
+        ]
+    ]
+},
+{
+    "thumb": "amia26/ehrnavigator-thumb.png",
+    "title": "The EHRNavigator multi-agent system for patient-level clinical question answering over heterogeneous electronic health records",
+    "authors": "Lingfei Qian, Mauro Giuffrè, Yan Wang, Huan He, Qianqian Xie, Xuguang Ai, Xueqing Peng, Fan Ma, Ruey-Ling Weng, Donald Wright, Adan Wang, Qingyu Chen, Vipina K. Keloth, Hua Xu",
+    "date": "Nov 24, 2026",
+    "source": "npj Health Systems",
+    "type": "journal",
+    "links": [
+        [
+            "Article",
+            "https://www.nature.com/articles/s44401-026-00149-1",
+            "paper"
+        ],
+        [
+            "10.1038/s44401-026-00149-1",
+            "https://doi.org/10.1038/s44401-026-00149-1",
+            "doi"
+        ],
+        [
+            "AMIA 2026 Podium Abstract",
+            "https://amia.secure-platform.com/symposium/gallery/rounds/82037/details/31965",
+            "program"
+        ]
+    ]
+},
+{
+    "thumb": "amia26/reclaim-thumb.png",
+    "title": "Foundation Models to Unlock Real-World Evidence from Nationwide Medical Claims",
+    "authors": "Fan Ma, Yuntian Liu, Xiang Lan, Jun Ni, Weipeng Zhou, Mauro Giuffrè, Laila Rasmy, Lingfei Qian, Xueqing Peng, Yujia Zhou, Ruey-Ling Weng, Huan He, Andrew Loza, Qingyu Chen, Hua Xu",
+    "date": "Nov 10, 2026",
+    "source": "AMIA 2026 Annual Symposium (Poster 200)",
+    "type": "conference",
+    "place": "Dallas, TX",
+    "links": [
+        [
+            "AMIA program",
+            "https://amia.secure-platform.com/symposium/gallery/rounds/82037/details/31658",
+            "program"
+        ]
+    ]
+},
+{
+    "thumb": "amia26/echograph-thumb.png",
+    "title": "From Eligibility Criteria to Patient Cohorts: An Agent-based Visual Analytics System for EHR Cohort Identification",
+    "authors": "Huan He, Vincent Zhang, Lingfei Qian, Vipina K. Keloth, Ruey-Ling Weng, Yujia Zhou, Na Hong, Hua Xu",
+    "date": "Nov 10, 2026",
+    "source": "AMIA 2026 Annual Symposium (Poster 243)",
+    "type": "conference",
+    "place": "Dallas, TX",
+    "links": [
+        [
+            "AMIA program",
+            "https://amia.secure-platform.com/symposium/gallery/rounds/82037/details/32028",
+            "program"
+        ]
+    ]
+},
+{
+    "thumb": "amia26/lightweight-spec-thumb.png",
+    "title": "Leveraging Lightweight Specifications and Coding Agents to Develop Software Tools for Data Analysis in Biomedical Research",
+    "authors": "Huan He, Yujia Zhou, Xueqing Peng, Vipina K. Keloth, Lingfei Qian, Vincent Zhang, Na Hong, Hua Xu",
+    "date": "Nov 10, 2026",
+    "source": "AMIA 2026 Annual Symposium (Podium Abstract)",
+    "type": "conference",
+    "place": "Dallas, TX",
+    "links": [
+        [
+            "AMIA program",
+            "https://amia.secure-platform.com/symposium/gallery/rounds/82037/details/31801",
+            "program"
+        ]
+    ]
+},
+{
+    "thumb": "amia26/s-index-thumb.png",
+    "title": "S-index - A Refined Data Sharing Index to Promote and Reward Biomedical Data Reuse",
+    "authors": "Kalpana Raja, Eric Gossett, Xueqing Peng, Ellen Zhen, Christopher Gilman, Ruey-Ling Weng, Huan He, Lucila Ohno-Machado, Hua Xu",
+    "date": "Nov 10, 2026",
+    "source": "AMIA 2026 Annual Symposium (Podium Abstract)",
+    "type": "conference",
+    "place": "Dallas, TX",
+    "links": [
+        [
+            "AMIA program",
+            "https://amia.secure-platform.com/symposium/gallery/rounds/82037/details/31222",
+            "program"
+        ]
+    ]
+},
+{
+    "thumb": "amia26/nobl-thumb.png",
+    "title": "The Evolving Landscape of Biomedical Innovation",
+    "authors": "Xueqing Peng, Huan He, Rui Shi, Vipina K. Keloth, Lingfei Qian, Yan Hu, Ruey-Ling Weng, Jimin Huang, Qianqian Xie, Fares Alahdab, Erin Leahey, Brian Ondov, Qiaozhu Mei, Na Hong, Hua Xu",
+    "date": "Nov 10, 2026",
+    "source": "AMIA 2026 Annual Symposium (Podium Abstract)",
+    "type": "conference",
+    "place": "Dallas, TX",
+    "links": [
+        [
+            "AMIA program",
+            "https://amia.secure-platform.com/symposium/gallery/rounds/82037/details/32400",
+            "program"
+        ]
+    ]
+},
+{
+    "thumb": "jco/agentic-guideline-2026-thumb.jpg",
+    "title": "Transforming Evidence into Answers: An Agentic Framework to Support Living Clinical Practice Guidelines",
+    "authors": "Syed Arsalan Ahmed Naqvi, Muhammad Ali Khan, Fouad Nahhat, Muhammad Uzair Sarfraz, Priya Kuma, Zaryab Bin Riaz, Bryan Rumble, Thomas K. Oliver, Jeremy Warner, Irbaz Riaz, Huan He",
+    "date": "Nov 10, 2026",
+    "source": "AMIA 2026 Annual Symposium (Podium Abstract)",
+    "type": "conference",
+    "place": "Dallas, TX",
+    "links": [
+        [
+            "AMIA program",
+            "https://amia.secure-platform.com/symposium/gallery/rounds/82037/details/31835",
+            "program"
+        ]
+    ]
+},
+{
+    "thumb": "amia26/metavisagent-thumb.png",
+    "title": "A Skill-Oriented Agent Framework for Meta-Analysis in Systematic Reviews",
+    "authors": "Kaneez Zahra Rubab Khakwani, Syed Arsalan Ahmed Naqvi, Muhammad Ali Khan, Zaryab Bin Riaz, Bryan Rumble, Thomas K. Oliver, Jeremy Warner, Huan He, Irbaz Riaz",
+    "date": "Nov 9, 2026",
+    "source": "AMIA 2026 Annual Symposium (Podium Abstract)",
+    "type": "conference",
+    "place": "Dallas, TX",
+    "links": [
+        [
+            "AMIA program",
+            "https://amia.secure-platform.com/symposium/gallery/rounds/82037/details/31824",
+            "program"
+        ]
+    ]
+},
+{
+    "thumb": "amia26/bedside-dx-mads-placeholder.png",
+    "title": "BedsideDx: Toward Bedside-Ready Diagnosis with a Safe, Verifiable, and Actionable Agentic AI Framework",
+    "authors": "Fan Ma, Mauro Giuffrè, Donald Wright, Kent McCann, Lingfei Qian, Mingyang Jiang, Chi-Wing Ng, Huan He, Cathy Shyr, Qingyu Chen, Lee Schwamm, Hua Xu",
+    "date": "Nov 9, 2026",
+    "source": "AMIA 2026 Annual Symposium (Podium Abstract)",
+    "type": "conference",
+    "place": "Dallas, TX",
+    "links": [
+        [
+            "AMIA program",
+            "https://amia.secure-platform.com/symposium/gallery/rounds/82037/details/30932",
+            "program"
+        ]
+    ]
+},
+{
+    "thumb": "amia26/iris-thumb.png",
+    "title": "IRIS: Time-structured Manifold Projections",
+    "authors": "Brian Ondov, Chia-Hsuan Chang, Xueqing Peng, Huan He, Hua Xu",
+    "date": "Nov 9, 2026",
+    "source": "AMIA 2026 Annual Symposium (Podium Abstract)",
+    "type": "conference",
+    "place": "Dallas, TX",
+    "links": [
+        [
+            "AMIA program",
+            "https://amia.secure-platform.com/symposium/gallery/rounds/82037/details/32022",
+            "program"
+        ]
+    ]
+},
+{
+    "thumb": "amia26/cancer-mortality-thumb.png",
+    "title": "Understanding the Role of Large Language Models in Cancer Mortality Prediction: A Real-World Study",
+    "authors": "Xueqing Peng, Maureen Canavan, Huan He, Sarah Westvold, Lingfei Qian, Cary Gross, Scott Huntington, Hua Xu",
+    "date": "Nov 9, 2026",
+    "source": "AMIA 2026 Annual Symposium (Podium Abstract)",
+    "type": "conference",
+    "place": "Dallas, TX",
+    "links": [
+        [
+            "AMIA program",
+            "https://amia.secure-platform.com/symposium/gallery/rounds/82037/details/32381",
+            "program"
+        ]
+    ]
+},
+{
+    "thumb": "amia26/vahc26-workshop-thumb.png",
+    "title": "17th Annual Workshop on Visual Analytics in Healthcare (VAHC 2026)",
+    "authors": "Swaminathan Kandaswamy, Huan He, Diana Lin, Victor Lin, Danny Wu",
+    "date": "Nov 7, 2026",
+    "source": "AMIA 2026 Annual Symposium (Workshop - Collaborative)",
+    "type": "conference",
+    "place": "Dallas, TX",
+    "links": [
+        [
+            "AMIA program",
+            "https://amia.secure-platform.com/symposium/gallery/rounds/82037/details/30720",
+            "program"
+        ]
+    ]
+},
+{
     "thumb": "jamia/citesure-thumb.jpg",
     "title": "CiteSure: retrieval-augmented large language models for faithful biomedical citation recommendation",
     "authors": "Qianqian Xie, Jeffrey Zhang, Yan Wang, Jimin Huang, Fongci Lin, Ruey-Ling Weng, Huan He, Qingyu Chen, Hua Xu",
